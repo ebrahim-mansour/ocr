@@ -1,0 +1,8 @@
+services:
+  arabic-ocr:
+    build: .
+    container_name: arabic-ocr
+    volumes:
+      - .:/app
+    command: python ocr.py
+
